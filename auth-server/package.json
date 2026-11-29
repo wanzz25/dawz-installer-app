@@ -1,0 +1,15 @@
+{
+  "name": "dawz-auth-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "axios": "^1.18.1",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.5.2",
+    "nodemailer": "^6.9.16"
+  }
+}
